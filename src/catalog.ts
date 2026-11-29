@@ -1,6 +1,6 @@
 // The catalogue of INE Uruguay operations and tables, built offline by `npm run catalog`
 // (scripts/build-catalog.ts) and shipped as catalog/catalog.json. INE publishes no catalogue and
-// no API; this file is the map from "what INE measures" to "which spreadsheet holds it".
+// no API for its published figures (ANDA serves metadata and microdata); this file is the map from "what INE measures" to "which spreadsheet holds it".
 
 import fs from "node:fs";
 import path from "node:path";

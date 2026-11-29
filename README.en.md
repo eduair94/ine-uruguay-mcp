@@ -30,7 +30,7 @@ answers with the figures **and a link to the official INE spreadsheet** they cam
 
 On 26 November 2026 [Spain's INE published its institutional MCP server](https://github.com/es-ine/mcp):
 five tools called in order, each step validating what the previous one returned, every figure
-with its source. **Uruguay's INE has no API** — it publishes Excel workbooks on gub.uy. This
+with its source. **Uruguay's INE has no API for its published figures** — it publishes them as Excel workbooks on gub.uy (its ANDA catalogue has a REST API for metadata and microdata, not for the computed series). This
 project copies the Spanish design as is (same tool names, same enforced order, same `BLOCKED`
 errors, batch requests, mandatory `source`, latest period by default) and supplies the missing
 API: a catalogue crawled from INE's site and a reader for the layouts its spreadsheets repeat,

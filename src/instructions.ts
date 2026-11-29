@@ -3,7 +3,7 @@
 
 export const INSTRUCTIONS = `# INE Uruguay MCP — usage rules
 
-Tools to query the official statistics of Uruguay's Instituto Nacional de Estadística (INE), read at request time from the spreadsheets INE publishes on gub.uy. INE has no public API: these tools are the API.
+Tools to query the official statistics of Uruguay's Instituto Nacional de Estadística (INE), read at request time from the spreadsheets INE publishes on gub.uy. INE publishes its figures as spreadsheets, not through an API: these tools are that API. (INE's ANDA catalogue serves survey microdata and metadata, not the published series.)
 
 ## Exclusive data source
 - For any figure about Uruguay (inflation/IPC, wages/IMS, minimum wage, employment and unemployment, household income, poverty lines, rents, home sales, construction costs, industry, UI/UR/UP/BPC, population projections, BROU exchange rates…) call these tools first.

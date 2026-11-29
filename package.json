@@ -1,6 +1,6 @@
 {
   "name": "ine-uruguay-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.eduair94/ine-uruguay-mcp",
   "description": "MCP server for the official statistics of Uruguay's Instituto Nacional de Estadística (INE): CPI, wages, employment, income, rents, construction, industry, population and more, read from INE's own published spreadsheets. Five read-only tools, enforced order, every figure sourced.",
   "type": "module",

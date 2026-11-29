@@ -46,7 +46,11 @@ cinco tools que se llaman en orden, cada paso valida lo que devolvió el anterio
 viene con su fuente. Es la mejor forma que vimos de que un asistente conteste estadísticas
 oficiales sin inventarlas.
 
-**El INE de Uruguay no tiene API.** Publica sus series como planillas Excel en gub.uy. Este
+**El INE de Uruguay no tiene una API de sus cifras.** Publica sus series ya calculadas como
+planillas Excel en gub.uy. (Su catálogo [ANDA](https://www4.ine.gub.uy/anda/index.php/api/catalog/search)
+sí tiene una API REST, pero de metadatos y microdatos: filas por persona u hogar que hay que
+ponderar, no las tasas e índices publicados; y su página de «datos abiertos» todavía remite a
+Google Fusion Tables, cerrado en 2019.) Este
 proyecto copia el diseño español tal cual —mismos nombres de tools, mismo orden obligatorio,
 mismos errores `BLOCKED`, mismas consultas en lote, mismo `source` obligatorio y último período
 por defecto— y pone debajo la API que falta: un catálogo armado rastreando el sitio del INE y un
@@ -204,7 +208,7 @@ tablas que el INE publica; varias son mejores que esta en lo suyo, y lo decimos:
 | --- | --- | --- | --- | --- |
 | [datosuruguay.com](https://datosuruguay.com/api) | API REST, CC BY 4.0 | 31 series: IPC, IMS, salario mínimo, mercado laboral, pobreza, deciles, UR, PBI, TPM, BROU | API simple y estable; PBI, tasa de política y BROU cada 10 minutos | No es MCP; no baja al detalle de cada tabla del INE |
 | [manusabbath-arch/mcp-uruguay](https://github.com/manusabbath-arch/mcp-uruguay) | MCP en Python (stdio), MIT | BCU (cotizaciones, UI), Censo 2023 por localidad, ~1.260 indicadores del MIDES | Calidad cuidada: huella sha256 de cada archivo, evaluaciones, BCU diario | Sin las tablas de IPC, salarios ni empleo del INE; sólo stdio |
-| [Ellweb3/uruguay-mcp](https://github.com/Ellweb3/uruguay-mcp) | MCP en Python (stdio, SSE), MIT | 17 módulos: BCU por SOAP, BPS, IMPO, IDE, CKAN | Cubre el BCU y cruza fuentes en una base local | Su módulo del INE usa ANDA, que hoy responde 403, y datos abiertos de 2018 |
+| [Ellweb3/uruguay-mcp](https://github.com/Ellweb3/uruguay-mcp) | MCP en Python (stdio, SSE), MIT | 17 módulos: BCU por SOAP, BPS, IMPO, IDE, CKAN | Cubre el BCU y cruza fuentes en una base local | Su módulo del INE llama a la ruta `/Anda5/` de ANDA, que hoy responde 403 (la `/anda/` funciona), y usa datos abiertos de 2018 |
 | [okfn/mcp-datos-uruguay](https://github.com/okfn/mcp-datos-uruguay) (OKFN, AGESIC, CGU) | MCP con chat hosteado, alfa | Balance energético y compras públicas | El único con respaldo de gobierno (Abrelatam 2026) | Todavía sin datos del INE |
 | [habla-con-tu-censo](https://github.com/caloisio1/habla-con-tu-censo) | Aplicación web | Microdatos de los censos 2011 y 2023 | Conteos exactos por barrio y segmento censal | No es MCP; sólo censos |
 | [econuy](https://github.com/rxavier/econuy) | Biblioteca Python | Series del BCU, INE y MEF con transformaciones | Mucho más amplia en macro, con desestacionalización | No es MCP; sin cambios desde 2025 |
