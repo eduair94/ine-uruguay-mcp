@@ -7,6 +7,7 @@
 Un servidor [Model Context Protocol](https://modelcontextprotocol.io) para las estadísticas del
 **Instituto Nacional de Estadística (INE)** de Uruguay.
 
+[![npm](https://img.shields.io/npm/v/ine-uruguay-mcp?logo=npm)](https://www.npmjs.com/package/ine-uruguay-mcp)
 ![Node](https://img.shields.io/badge/node-%E2%89%A520-339933?logo=node.js&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-server-6E56CF)
 ![Transport](https://img.shields.io/badge/transporte-stdio%20%7C%20Streamable%20HTTP-0A7EA4)
@@ -33,7 +34,7 @@ enlace a la planilla oficial del INE** de donde salieron.
 | | |
 | --- | --- |
 | **Endpoint hosteado** | `https://mcp.cambio-uruguay.com/mcp/ine` (Streamable HTTP, sin autenticación) |
-| **Local** | `npx -y github:eduair94/ine-uruguay-mcp` (stdio) |
+| **Local** | `npx -y ine-uruguay-mcp` (stdio) |
 | **Cobertura** | 40 operaciones, 341 planillas publicadas, **228 legibles de punta a punta** ([catálogo](Resources/Catalogo.md)) |
 | **Datos** | IPC desde 1937, IMS y salario mínimo, empleo y desempleo (ECH), ingresos de los hogares, líneas de pobreza, alquileres y compraventas (IAI), costo de la construcción, industria (IVFIM), precios al productor, UI/UP/UR/URA/BPC, cotizaciones del BROU desde 2001, proyecciones de población 2024–2070, censos, energía, turismo |
 | **Idioma** | Descripciones de las tools en inglés; datos en español, como los publica el INE |
@@ -74,13 +75,13 @@ O usalo sin instalar nada en el [asistente de cambio-uruguay.com](https://cambio
 Necesita Node.js 20 o más.
 
 ```bash
-claude mcp add ine-uruguay -- npx -y github:eduair94/ine-uruguay-mcp
+claude mcp add ine-uruguay -- npx -y ine-uruguay-mcp
 ```
 
 ```json
 {
   "mcpServers": {
-    "ine-uruguay": { "command": "npx", "args": ["-y", "github:eduair94/ine-uruguay-mcp"] }
+    "ine-uruguay": { "command": "npx", "args": ["-y", "ine-uruguay-mcp"] }
   }
 }
 ```

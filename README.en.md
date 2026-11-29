@@ -22,7 +22,7 @@ answers with the figures **and a link to the official INE spreadsheet** they cam
 | | |
 | --- | --- |
 | **Hosted endpoint** | `https://mcp.cambio-uruguay.com/mcp/ine` (Streamable HTTP, no auth) |
-| **Local** | `npx -y github:eduair94/ine-uruguay-mcp` (stdio) |
+| **Local** | `npx -y ine-uruguay-mcp` (stdio) |
 | **Coverage** | 40 operations, 341 published spreadsheets, **228 readable end to end** |
 | **Data** | CPI since 1937, wages and minimum wage, employment and unemployment, household income, poverty lines, rents and home sales, construction costs, industry, producer prices, UI/UP/UR/BPC, BROU exchange rates since 2001, population projections to 2070 |
 
@@ -46,7 +46,7 @@ same design over another source. Not an official INE Uruguay product.
 | Claude Code | `claude mcp add --transport http ine-uruguay https://mcp.cambio-uruguay.com/mcp/ine` |
 | Cursor | `{"mcpServers":{"ine-uruguay":{"url":"https://mcp.cambio-uruguay.com/mcp/ine"}}}` |
 | VS Code | `{"servers":{"ine-uruguay":{"type":"http","url":"https://mcp.cambio-uruguay.com/mcp/ine"}}}` |
-| Local stdio | `claude mcp add ine-uruguay -- npx -y github:eduair94/ine-uruguay-mcp` |
+| Local stdio | `claude mcp add ine-uruguay -- npx -y ine-uruguay-mcp` |
 | Your own HTTP | `MCP_TRANSPORT=http MCP_PORT=8790 node dist/index.js` (stateful, `mcp-session-id`) |
 | Embed | `import { registerIneTools } from "ine-uruguay-mcp"; registerIneTools(server)` |
 
