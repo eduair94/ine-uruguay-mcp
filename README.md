@@ -196,7 +196,22 @@ tabla sale de su URL y el de una operación de su código.
 
 Otras formas de llegar a estadísticas uruguayas desde un programa o un asistente, a noviembre de 2026:
 
-_Sección en preparación._
+Revisadas una por una el 29/11/2026 (GitHub, una llamada en vivo o `tools/list`). Ninguna lee las
+tablas que el INE publica; varias son mejores que esta en lo suyo, y lo decimos:
+
+| Proyecto | Qué es | Qué cubre de Uruguay | Dónde es mejor | Qué le falta |
+| --- | --- | --- | --- | --- |
+| [datosuruguay.com](https://datosuruguay.com/api) | API REST, CC BY 4.0 | 31 series: IPC, IMS, salario mínimo, mercado laboral, pobreza, deciles, UR, PBI, TPM, BROU | API simple y estable; PBI, tasa de política y BROU cada 10 minutos | No es MCP; no baja al detalle de cada tabla del INE |
+| [manusabbath-arch/mcp-uruguay](https://github.com/manusabbath-arch/mcp-uruguay) | MCP en Python (stdio), MIT | BCU (cotizaciones, UI), Censo 2023 por localidad, ~1.260 indicadores del MIDES | Calidad cuidada: huella sha256 de cada archivo, evaluaciones, BCU diario | Sin las tablas de IPC, salarios ni empleo del INE; sólo stdio |
+| [Ellweb3/uruguay-mcp](https://github.com/Ellweb3/uruguay-mcp) | MCP en Python (stdio, SSE), MIT | 17 módulos: BCU por SOAP, BPS, IMPO, IDE, CKAN | Cubre el BCU y cruza fuentes en una base local | Su módulo del INE usa ANDA, que hoy responde 403, y datos abiertos de 2018 |
+| [okfn/mcp-datos-uruguay](https://github.com/okfn/mcp-datos-uruguay) (OKFN, AGESIC, CGU) | MCP con chat hosteado, alfa | Balance energético y compras públicas | El único con respaldo de gobierno (Abrelatam 2026) | Todavía sin datos del INE |
+| [habla-con-tu-censo](https://github.com/caloisio1/habla-con-tu-censo) | Aplicación web | Microdatos de los censos 2011 y 2023 | Conteos exactos por barrio y segmento censal | No es MCP; sólo censos |
+| [econuy](https://github.com/rxavier/econuy) | Biblioteca Python | Series del BCU, INE y MEF con transformaciones | Mucho más amplia en macro, con desestacionalización | No es MCP; sin cambios desde 2025 |
+| [Datos UY/AR](https://datosuyar.dev/mcp), [latamref](https://latamref.dev) | MCP hosteados, pagos | BCU (UI, cotizaciones), feriados, IPC titular, BPC | Cero instalación, citas legales y recibos firmados (latamref) | De pago y sólo series titulares |
+
+Para comparar Uruguay con otros países sirven los MCP del [Banco Mundial](https://github.com/anshumax/world_bank_mcp_server),
+el [FMI](https://github.com/cyanheads/imf-mcp-server) o DBnomics, sin el detalle por departamento,
+quintil o tabla del INE.
 
 ## Limitaciones
 
