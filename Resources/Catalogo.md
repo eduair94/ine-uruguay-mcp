@@ -1,6 +1,6 @@
 # Catálogo de operaciones del INE Uruguay
 
-Generado el 2026-11-29 con `npm run catalog`. **40** operaciones, **341** planillas publicadas, **228** legibles de punta a punta hoy; el resto queda listado con el motivo.
+Generado el 2026-11-30 con `npm run catalog`. **40** operaciones, **341** planillas publicadas, **228** legibles de punta a punta hoy; el resto queda listado con el motivo.
 
 | Id | Código | Operación | Tablas | Disponibles |
 | --- | --- | --- | ---: | ---: |
