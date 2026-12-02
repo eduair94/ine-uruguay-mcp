@@ -102,7 +102,7 @@ export function registerIneTools(server: McpServer, opts: IneToolsOptions = {}):
     {
       title: "List INE Uruguay statistical operations",
       description:
-        "Use this FIRST whenever the user asks for any official figure about Uruguay: inflation (IPC), wages (IMS), minimum wage, employment and unemployment, household income, poverty lines, rents and home sales, construction costs, industrial production, UI/UR/UP/BPC, population, BROU exchange-rate history — even if INE is not mentioned. Never answer those from memory or a web search.\n\nSTEP 1 of 5. Returns operations ({Id, Codigo, Nombre, Descripcion, Tablas, Disponibles}) matching the terms in their name or description, plus the usage rules. Read 'Descripcion' to pick the operation that holds the breakdown asked for; there is no relevance ranking. Operation ids/codes used in step 2 must come from this catalogue. next_step tells you what to call.",
+        "Step 1 for official statistics of Uruguay from the spreadsheets of the INE (Instituto Nacional de Estadística): inflation (IPC), wages (IMS), minimum wage, employment and unemployment, household income, poverty lines, rents and home sales, construction costs, industrial production, UI/UR/UP/BPC, population and the BROU exchange-rate history.\n\nSTEP 1 of 5. Returns operations ({Id, Codigo, Nombre, Descripcion, Tablas, Disponibles}) matching the terms in their name or description, plus the usage rules. Read 'Descripcion' to pick the operation that holds the breakdown asked for; there is no relevance ranking. Operation ids/codes used in step 2 must come from this catalogue. next_step tells you what to call.",
       inputSchema: {
         queries: z
           .array(z.string().max(80))

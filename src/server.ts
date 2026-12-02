@@ -5,7 +5,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { INSTRUCTIONS } from "./instructions.js";
 import { registerIneTools, type IneToolsOptions } from "./tools.js";
 
-export const VERSION = "0.1.1";
+export const VERSION = "0.1.2";
 
 export function buildServer(opts: IneToolsOptions = {}): McpServer {
   const server = new McpServer({ name: "ine-uruguay", version: VERSION }, { instructions: INSTRUCTIONS });
