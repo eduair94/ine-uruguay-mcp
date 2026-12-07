@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T15:58:43.269Z",
+ "generado": "2026-12-07T06:54:59.785Z",
  "operations": [
   {
    "Id": 100,
@@ -340,7 +340,7 @@
    "Nombre": "Publicaciones de encuesta-nacional-adolescencia-juventud",
    "Descripcion": "Planillas publicadas por el INE en esta página.",
    "Url": "https://www.gub.uy/instituto-nacional-estadistica/encuesta-nacional-adolescencia-juventud",
-   "Tablas": 2,
+   "Tablas": 3,
    "Disponibles": 0
   },
   {
@@ -373,7 +373,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2010-12",
-   "Hasta": "2026-10",
+   "Hasta": "2026-11",
    "Variables": [
     "Serie (3)"
    ],
@@ -389,7 +389,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1937-07",
-   "Hasta": "2026-10",
+   "Hasta": "2026-11",
    "Variables": [
     "Serie (7)"
    ],
@@ -405,7 +405,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2022-10",
-   "Hasta": "2026-10",
+   "Hasta": "2026-12",
    "Variables": [
     "Serie (6)"
    ],
@@ -438,7 +438,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2011-01",
-   "Hasta": "2026-10",
+   "Hasta": "2026-11",
    "Variables": [
     "08 - 09 - 10 - 11 - 12 - 13 (13)",
     "Serie (1)"
@@ -472,7 +472,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2022-10",
-   "Hasta": "2026-10",
+   "Hasta": "2026-11",
    "Variables": [
     "Serie (668)"
    ],
@@ -488,7 +488,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2022-10",
-   "Hasta": "2026-10",
+   "Hasta": "2026-11",
    "Variables": [
     "Serie (668)"
    ],
@@ -504,7 +504,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2022-10",
-   "Hasta": "2026-10",
+   "Hasta": "2026-11",
    "Variables": [
     "Serie (668)"
    ],
@@ -771,7 +771,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1968-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (4)"
    ],
@@ -787,7 +787,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1996-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (3)"
    ],
@@ -803,7 +803,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1985-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (3)"
    ],
@@ -819,7 +819,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2002-12",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Hoja (2)",
     "Serie (19)"
@@ -836,7 +836,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2003-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Hoja (2)",
     "Serie (40)"
@@ -853,7 +853,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1968-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (4)"
    ],
@@ -869,7 +869,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1996-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (3)"
    ],
@@ -885,7 +885,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2002-12",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (3)"
    ],
@@ -901,7 +901,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2002-12",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (4)"
    ],
@@ -2318,7 +2318,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2016-01",
-   "Hasta": "2026-10",
+   "Hasta": "2026-11",
    "Variables": [
     "Serie (10)"
    ],
@@ -3575,7 +3575,7 @@
    "Estado": "disponible",
    "Periodicidad": "Diaria",
    "Desde": "2002-06-01",
-   "Hasta": "2026-12-05",
+   "Hasta": "2027-01-05",
    "Variables": [
     "Serie (1)"
    ],
@@ -3591,7 +3591,7 @@
    "Estado": "disponible",
    "Periodicidad": "Diaria",
    "Desde": "2018-04-30",
-   "Hasta": "2026-11-30",
+   "Hasta": "2026-12-31",
    "Variables": [
     "Serie (1)"
    ],
@@ -3623,7 +3623,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1968-09",
-   "Hasta": "2026-11",
+   "Hasta": "2026-12",
    "Variables": [
     "Serie (1)"
    ],
@@ -3639,7 +3639,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1979-12",
-   "Hasta": "2026-08",
+   "Hasta": "2026-09",
    "Variables": [
     "Serie (1)"
    ],
@@ -3655,7 +3655,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "1975-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (1)"
    ],
@@ -3671,7 +3671,7 @@
    "Estado": "disponible",
    "Periodicidad": "Diaria",
    "Desde": "2001-10-01",
-   "Hasta": "2026-11-27",
+   "Hasta": "2026-12-04",
    "Variables": [
     "Serie (10)"
    ],
@@ -5213,6 +5213,16 @@
    "Nombre": "Diccionario ENAJ_2022",
    "Archivo": "Diccionario ENAJ_2022.xls",
    "Url": "https://www5.ine.gub.uy/documents/ANDA/ENAJ/Diccionario%20ENAJ_2022.xls",
+   "Pagina": "https://www.gub.uy/instituto-nacional-estadistica/encuesta-nacional-adolescencia-juventud",
+   "Estado": "pendiente",
+   "Motivo": "planilla sin serie temporal reconocible (diccionario, codificador o cuadro de un solo período)"
+  },
+  {
+   "Id": 1801587,
+   "Operacion": 842,
+   "Nombre": "Diccionario_de_variables_ENAJ_2025",
+   "Archivo": "Diccionario_de_variables_ENAJ_2025.xlsx",
+   "Url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/PDF/ENAJ/Diccionario_de_variables_ENAJ_2025.xlsx",
    "Pagina": "https://www.gub.uy/instituto-nacional-estadistica/encuesta-nacional-adolescencia-juventud",
    "Estado": "pendiente",
    "Motivo": "planilla sin serie temporal reconocible (diccionario, codificador o cuadro de un solo período)"
