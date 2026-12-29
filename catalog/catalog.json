@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T21:45:23.280Z",
+ "generado": "2026-12-28T06:53:26.752Z",
  "operations": [
   {
    "Id": 100,
@@ -2798,7 +2798,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2017-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (20)"
    ],
@@ -2814,7 +2814,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2017-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (5)"
    ],
@@ -2830,7 +2830,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2017-01",
-   "Hasta": "2026-09",
+   "Hasta": "2026-10",
    "Variables": [
     "Serie (20)"
    ],
@@ -2846,7 +2846,7 @@
    "Estado": "disponible",
    "Periodicidad": "Mensual",
    "Desde": "2017-01",
-   "Hasta": "2026-08",
+   "Hasta": "2026-09",
    "Variables": [
     "Serie (3)"
    ],

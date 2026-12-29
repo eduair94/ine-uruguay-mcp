@@ -1,6 +1,6 @@
 # Catálogo de operaciones del INE Uruguay
 
-Generado el 2026-12-22 con `npm run catalog`. **40** operaciones, **342** planillas publicadas, **228** legibles de punta a punta hoy; el resto queda listado con el motivo.
+Generado el 2026-12-28 con `npm run catalog`. **40** operaciones, **342** planillas publicadas, **228** legibles de punta a punta hoy; el resto queda listado con el motivo.
 
 | Id | Código | Operación | Tablas | Disponibles |
 | --- | --- | --- | ---: | ---: |
@@ -190,10 +190,10 @@ Generado el 2026-12-22 con `npm run catalog`. **40** operaciones, **342** planil
 | `IAI-ALQ` | [TipovivMontevideoVCantidad](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Alquileres/TipovivMontevideoVCantidad.xlsx) | 2025-09 – 2026-10 | Mensual |
 | `IAI-ALQ` | [TipovivMontevideoVPromedio_1](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Alquileres/Cerradas/TipovivMontevideoVPromedio_1.xlsx) | 2019-11 – 2026-03 | Mensual |
 | `IAI-ALQ` | [TipovivMontevideoVPromedio](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Alquileres/TipovivMontevideoVPromedio.xlsx) | 2025-09 – 2026-10 | Mensual |
-| `IAI-CV` | [AltaCompraventaXDepartamento](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/AltaCompraventaXDepartamento.xlsx) | 2017-01 – 2026-09 | Mensual |
-| `IAI-CV` | [InscripcionesCompraventaXMovimiento](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/InscripcionesCompraventaXMovimiento.xlsx) | 2017-01 – 2026-09 | Mensual |
-| `IAI-CV` | [InscripcionesXDepartamento](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/InscripcionesXDepartamento.xlsx) | 2017-01 – 2026-09 | Mensual |
-| `IAI-CV` | [MedianaAltaCompraventaXRegion](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/MedianaAltaCompraventaXRegion.xlsx) | 2017-01 – 2026-08 | Mensual |
+| `IAI-CV` | [AltaCompraventaXDepartamento](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/AltaCompraventaXDepartamento.xlsx) | 2017-01 – 2026-10 | Mensual |
+| `IAI-CV` | [InscripcionesCompraventaXMovimiento](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/InscripcionesCompraventaXMovimiento.xlsx) | 2017-01 – 2026-10 | Mensual |
+| `IAI-CV` | [InscripcionesXDepartamento](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/InscripcionesXDepartamento.xlsx) | 2017-01 – 2026-10 | Mensual |
+| `IAI-CV` | [MedianaAltaCompraventaXRegion](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/IAI/Compraventa/MedianaAltaCompraventaXRegion.xlsx) | 2017-01 – 2026-09 | Mensual |
 | `ICCV` | [Índice del Costo de la Construcción de Vivienda. · Nivel General y variaciones mensual, acumulada año y de últimos doce ](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/ICCV/Base%20Junio%202023=100/ICC%20C1%20B23%20M.xlsx) | 1976-01 – 2026-10 | Mensual |
 | `ICCV` | [Índice de Costo de la Construcción de Vivienda según tipología y algunos componentes del costo. · Tipología 5 · Índice G](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/ICCV/Base%20Junio%202023=100/ICC%20C2%20B23%20M.xlsx) | 1999-12 – 2026-10 | Mensual |
 | `ICCV` | [Índice de Costo de la Construcción de Vivienda según rubros de obra · Base Junio 2023 = 100](https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/SERIES%20Y%20OTROS/ICCV/Base%20Junio%202023=100/ICC%20C3%20B23%20M.xlsx) | 2023-06 – 2026-10 | Mensual |
